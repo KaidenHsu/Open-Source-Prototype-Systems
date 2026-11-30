@@ -1,6 +1,6 @@
 # Open Source Prototype Systems
 
-A RISC-V processor is first examined on its own, then integrated with memory and extended into a multicore prototype system. As resources are shared across cores, questions of correctness and coordination are introduced. Workload behavior is then analyzed to determine where specialized hardware can improve performance and efficiency. Throughout the course, prototypes are built and verified, and data collected from experiments are used to quantify system design trade-offs and inform design decisions.
+In this course, a prototype system is built in stages, from a simple processor core to a multicore system with shared memory. As resources are shared across cores, the focus shifts to cache coherence and synchronization. Workload behavior is then analyzed to determine where specialized hardware can improve performance and efficiency. Together, these stages illustrate what goes into building a robust, performant host-prototype system.
 
 ## CPU Core Pipeline and Memory Subsystem
 
